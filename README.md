@@ -104,9 +104,13 @@
 
 <h2 id="github-activity">05 &nbsp; / &nbsp; GITHUB INSIGHTS</h2>
 
-<div align="center">
-  <img src="./assets/insights-header.svg" alt="ShahirTech cyber-futuristic GitHub insights dashboard header" width="100%" />
-</div>
+<p align="center">
+  <img
+    src="./assets/insights-header.svg"
+    alt="ShahirTech Cyber GitHub Insights"
+    width="100%"
+  />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TELEMETRY-PUBLIC_DATA-071426?style=for-the-badge&labelColor=071426&color=00D9FF" alt="Public GitHub data" />
