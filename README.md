@@ -140,17 +140,24 @@
 
 <br />
 
-<!-- Main dynamic dashboard -->
+
+<!-- LIVE CYBER INTELLIGENCE DASHBOARD -->
 
 <div align="center">
-  <a href="https://github.com/ShahirTech">
-    <img
-      src="https://yourinsights.vercel.app/api/insight?username=ShahirTech&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true"
-      alt="ShahirTech complete GitHub insights dashboard"
-      width="100%"
-    />
-  </a>
+  <img
+    src="./assets/cyber-dashboard.gif"
+    alt="ShahirTech Live Cyber Dashboard"
+    width="100%"
+  />
 </div>
+
+<p align="center">
+  <sub>
+    LIVE GITHUB DATA · ANIMATED ANALYTICS ·
+    AUTOMATIC REFRESH EVERY SIX HOURS
+  </sub>
+</p>
+
 
 <br />
 
