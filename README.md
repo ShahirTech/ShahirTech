@@ -103,7 +103,11 @@
 </p>
 
 <h2 id="github-activity">05 &nbsp; / &nbsp; GITHUB INSIGHTS</h2>
+<h2>📊 GitHub Insights</h2>
 
+<p align="center">
+  <img src="https://yourinsights.vercel.app/api/insight?username=ShahirTech&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" />
+</p>
 <div align="center">
   <img src="./assets/insights-header.svg" alt="ShahirTech cyber-futuristic GitHub insights dashboard header" width="100%" />
 </div>
