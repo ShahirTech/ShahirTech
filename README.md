@@ -75,7 +75,8 @@
   <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-132033?style=flat-square&logo=openai&logoColor=80D8D0" alt="Artificial intelligence" />
   <img src="https://img.shields.io/badge/ROBOTICS-132033?style=flat-square&logo=probot&logoColor=A99BFF" alt="Robotics" />
   <img src="https://img.shields.io/badge/CYBERSECURITY-132033?style=flat-square&logo=kalilinux&logoColor=80D8D0" alt="Cybersecurity" />
-</p><h2 id="github-activity">05 &nbsp; / &nbsp; GITHUB INSIGHTS</h2><div align="center">
+</p><h2 id="github-activity">05 &nbsp; / &nbsp; GITHUB INSIGHTS</h2>
+<div align="center">
   <img src="./assets/insights-header.svg" alt="ShahirTech cyber-futuristic GitHub insights dashboard header" width="100%" />
 </div><p align="center">
   <img src="https://img.shields.io/badge/TELEMETRY-PUBLIC_DATA-071426?style=for-the-badge&labelColor=071426&color=00D9FF" alt="Public GitHub data" />
